@@ -1,0 +1,25 @@
+:host { display: block; min-height: 100vh; background: #f5f7fb; color: #192233; }
+.topbar { min-height: 68px; height: auto; padding: 0 clamp(18px, 5vw, 76px); background: #fff; color: #192233; border-bottom: 1px solid #e7ebf2; gap: 26px; }
+.brand { display: inline-flex; align-items: center; gap: 10px; color: inherit; text-decoration: none; font-size: 16px; font-weight: 750; letter-spacing: -0.02em; white-space: nowrap; }
+.brand-mark { display: grid; place-items: center; width: 34px; height: 34px; border-radius: 11px; background: #e8edff; color: #3949ab; font-size: 17px; font-weight: 800; }
+.primary-nav { display: flex; align-items: center; gap: 4px; height: 68px; }
+.primary-nav a { display: inline-flex; align-items: center; height: 36px; padding: 0 12px; border-radius: 9px; color: #68748a; text-decoration: none; font-size: 13px; font-weight: 600; }
+.primary-nav a:hover, .primary-nav a.active { color: #3547aa; background: #eef1ff; }
+.toolbar-spacer { flex: 1; }
+.phase-label, .user-label { color: #738096; font-size: 12px; font-weight: 600; white-space: nowrap; }
+.role-tag { margin-left: 5px; color: #5264be; font-size: 10px; letter-spacing: 0.05em; }
+.main-shell { width: min(1120px, calc(100% - 40px)); margin: 0 auto; padding: 38px 0 56px; }
+
+@media (max-width: 940px) {
+  .topbar { flex-wrap: wrap; gap: 8px 16px; padding-top: 10px; padding-bottom: 10px; }
+  .primary-nav { order: 3; width: 100%; height: 38px; overflow-x: auto; }
+  .primary-nav a { white-space: nowrap; }
+  .user-label { margin-left: auto; }
+  .main-shell { padding-top: 24px; }
+}
+
+@media (max-width: 520px) {
+  .main-shell { width: min(100% - 28px, 1120px); }
+  .phase-label { display: none; }
+  .user-label { font-size: 11px; }
+}
